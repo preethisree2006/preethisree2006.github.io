@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preethi Sree K | Data Scientist & ML Enthusiast Portfolio</title>
+    <meta name="description"
+        content="Personal portfolio of Preethi Sree K, a Computer Science Engineering student specializing in Data Science and Machine Learning.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+    <!-- Nebula Background -->
+    <div class="nebula-container">
+        <canvas id="starfield"></canvas>
+        <div class="nebula nebula-1"></div>
+        <div class="nebula nebula-2"></div>
+        <div class="nebula nebula-3"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo"><span>PS</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#gallery">My Moments</a></li>
+                <li><a href="#experience">Work Experience</a></li>
+                <li><a href="#resume">My Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <div class="nav-indicator"></div>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-image-wrapper">
+                <img src="your-photo.jpg" alt="Preethi Sree K" class="hero-image" id="profile-img">
+                <div class="image-glow"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="glitch-text" data-text="PREETHI SREE K">PREETHI SREE K</h1>
+                <h2 class="typing-text" id="typing-sub"></h2>
+                <p class="hero-tagline">Turning complex data into actionable insights through AI and Machine Learning.
+                    Passionate about solving real-world problems with code.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-glow">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/preethisreek" target="_blank" rel="noopener noreferrer" title="GitHub"
+                        class="social-icon">
+                        <svg viewBox="0 0 24 24" width="30" height="30" fill="#ffffff">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/preethi-sree-k-173a22281" target="_blank"
+                        rel="noopener noreferrer" title="LinkedIn" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="30" height="30">
+                            <path fill="#0A66C2"
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:preethisreek2706@gmail.com" title="Email" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="30" height="30">
+                            <path
+                                d="M1.5 5.25v13.5A2.25 2.25 0 0 0 3.75 21h1.5V11.25L12 16.5l6.75-5.25V21h1.5a2.25 2.25 0 0 0 2.25-2.25V5.25a2.25 2.25 0 0 0-2.25-2.25h-1.5L12 8.25 5.25 3h-1.5A2.25 2.25 0 0 0 1.5 5.25z"
+                                fill="#4285F4" />
+                            <path d="M5.25 3v8.25L12 16.5l6.75-5.25V3L12 8.25z" fill="#EA4335" />
+                            <path d="M18.75 21h1.5a2.25 2.25 0 0 0 2.25-2.25V11.25l-3.75 2.81v6.94z" fill="#34A853" />
+                            <path d="M3.75 21h1.5v-6.94L1.5 11.25v7.5A2.25 2.25 0 0 0 3.75 21z" fill="#FBBC04" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <h2 class="section-title"><span>About</span> Me</h2>
+            <div class="about-grid">
+                <div class="about-info card glass" data-reveal="left">
+                    <h3>Who am I?</h3>
+                    <p>I am a final-year B.E. Computer Science and Engineering student at Dhanalakshmi Srinivasan
+                        College of Engineering and Technology, Chennai. I am passionate about technology and
+                        continuously strive to improve my skills by working on real-world projects and exploring new
+                        domains.</p>
+                    <p>I worked as a Web Development Intern at Ziga Infotech and also a Frontend
+                        Engineer in a startup initiative, Hawkance, which I co-founded with my friends. Through these
+                        experiences, I have developed strong skills in frontend development, teamwork, and building
+                        user-focused applications.</p>
+                    <p>I am a quick learner with strong analytical thinking and problem-solving abilities. I was
+                        recognized as the Best Performer in Academics (2023–2024) and secured 2nd place in Chess during
+                        the 2025–2026 college sports day. My goal is to build a career in Data Science while leveraging
+                        my web development skills to create impactful and intelligent solutions.</p>
+
+                    <p>Alongside web development, I have a growing interest in Data Science and Machine Learning. I have
+                        worked on projects such as Handwritten Digit Recognition, Suspicious Activity Detection, and
+                        GPA/CGPA Calculator, where I explored data analysis and predictive modeling to solve practical
+                        problems.</p>
+                    <div class="stats-container">
+                        <div class="stat-card">
+                            <h4 class="counter" data-target="8.32">0</h4>
+                            <p>CGPA</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4 class="counter" data-target="3">0</h4>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4 class="counter" data-target="10+">0</h4>
+                            <p>Certs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education card glass" data-reveal="right">
+                    <h3>Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="dot"></div>
+                            <div class="timeline-content">
+                                <h4>B.E. Computer Science & Engineering</h4>
+                                <p>Dhanalakshmi Srinivasan College of Engineering and Technology</p>
+                                <span class="date">2023 - 2027</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="dot"></div>
+                            <div class="timeline-content">
+                                <h4>Higher Secondary Education</h4>
+                                <p>Sri Sankara Vidyalaya Mat.Hr.Sec.School</p>
+                                <span class="date">2021 - 2023 | 80%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical <span>Skills</span></h2>
+            <div class="skills-grid">
+                <!-- Programming -->
+                <div class="skill-category card glass" data-reveal="bottom">
+                    <div class="skill-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Programming</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><span class="skill-name"><i class="fa-brands fa-python skill-icon"></i>
+                                Python</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i class="fa-solid fa-database skill-icon"></i>
+                                SQL</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i class="fa-solid fa-code skill-icon"></i>
+                                C++</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i
+                                    class="fa-brands fa-square-js skill-icon"></i> JavaScript</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 70%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Analysis -->
+                <div class="skill-category card glass" data-reveal="bottom">
+                    <div class="skill-header">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Data Analysis</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><span class="skill-name"><i class="fa-solid fa-table skill-icon"></i>
+                                Pandas / NumPy</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i
+                                    class="fa-solid fa-chart-pie skill-icon"></i> Matplotlib / Seaborn</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i
+                                    class="fa-solid fa-file-excel skill-icon"></i> Excel</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i
+                                    class="fa-solid fa-chart-bar skill-icon"></i> Power BI</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Machine Learning -->
+                <div class="skill-category card glass" data-reveal="bottom">
+                    <div class="skill-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>Machine Learning</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><span class="skill-name"><i class="fa-solid fa-robot skill-icon"></i>
+                                Scikit-learn</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i
+                                    class="fa-solid fa-network-wired skill-icon"></i> TensorFlow / Keras</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i class="fa-solid fa-language skill-icon"></i>
+                                NLP</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 70%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i class="fa-solid fa-eye skill-icon"></i>
+                                Computer Vision</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category card glass" data-reveal="bottom">
+                    <div class="skill-header">
+                        <i class="fas fa-tools"></i>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><span class="skill-name"><i class="fa-brands fa-github skill-icon"></i>
+                                Git / GitHub</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i class="fa-solid fa-code skill-icon"></i> VS
+                                Code</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i class="fa-solid fa-book skill-icon"></i>
+                                Jupyter Notebooks</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item"><span class="skill-name"><i class="fa-brands fa-docker skill-icon"></i>
+                                Docker (Basic)</span>
+                            <div class="progress">
+                                <div class="bar" style="width: 40%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass" data-reveal="bottom">
+                    <div class="project-img-container">
+                        <div class="project-placeholder"><i class="fas fa-fingerprint"></i></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Handwritten Digit Recognition</h3>
+                        <p>A deep learning model trained on the MNIST dataset to classify handwritten digits with 98%+
+                            accuracy.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>CNN</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn"><i class="fab fa-github"></i> Source</a>
+                            <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass" data-reveal="bottom">
+                    <div class="project-img-container">
+                        <div class="project-placeholder"><i class="fas fa-users"></i></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Customer Segmentation</h3>
+                        <p>K-Means clustering algorithm used to segment customers based on purchasing behavior for
+                            marketing optimization.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Scikit-learn</span>
+                            <span>Analysis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn"><i class="fab fa-github"></i> Source</a>
+                            <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass" data-reveal="bottom">
+                    <div class="project-img-container">
+                        <div class="project-placeholder"><i class="fas fa-chart-pie"></i></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Optimization</h3>
+                        <p>Analyzing stock market data to calculate optimal asset allocation using the Markowitz
+                            Efficient Frontier.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Matplotlib</span>
+                            <span>Finance</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn"><i class="fab fa-github"></i> Source</a>
+                            <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="certificates section" id="certificates">
+        <div class="container">
+            <h2 class="section-title"><span>Certificates</span> & Achievements</h2>
+            <div class="filter-btns">
+                <button class="filter-btn active" data-filter="internship">Internships</button>
+                <button class="filter-btn" data-filter="course">Courses</button>
+                <button class="filter-btn" data-filter="award">Awards</button>
+            </div>
+            <div class="cert-grid" id="cert-grid">
+                <!-- Cert 1 -->
+                <div class="cert-item glass" data-category="internship" data-reveal="bottom">
+                    <div class="cert-inner">
+                        <div class="cert-front">
+                            <i class="fas fa-briefcase"></i>
+                            <h4>Web Development Intern</h4>
+                            <p>Ziga Infotech</p>
+                            <span class="date">Oct 2024</span>
+                        </div>
+                        <div class="cert-back">
+                            <p>Completed a 4-week internship focusing on predictive analytics and data preprocessing
+                                techniques.</p>
+                            <a href="#" class="btn btn-small">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 2 -->
+                <div class="cert-item glass" data-category="course" data-reveal="bottom">
+                    <div class="cert-inner">
+                        <div class="cert-front">
+                            <i class="fas fa-certificate"></i>
+                            <h4>UI/UX Design Course</h4>
+                            <p>Linyx Academy</p>
+                            <span class="date">Aug 2024</span>
+                        </div>
+                        <div class="cert-back">
+                            <p>Learned user-centric design principles, wireframing, and interactive prototyping using
+                                Figma.</p>
+                            <a href="#" class="btn btn-small">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 3 -->
+                <div class="cert-item glass" data-category="award" data-reveal="bottom">
+                    <div class="cert-inner">
+                        <div class="cert-front">
+                            <i class="fas fa-trophy"></i>
+                            <h4>Academic Performer</h4>
+                            <p>DSCE College</p>
+                            <span class="date">2023 - 2024</span>
+                        </div>
+                        <div class="cert-back">
+                            <p>Recognized for outstanding academic performance and maintaining a high CGPA throughout
+                                the academic year.</p>
+                            <a href="#" class="btn btn-small">View PDF</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Moments Carousel -->
+    <section class="moments-section section" id="gallery">
+        <div class="moments-container">
+            <h2 class="section-title">My <span>Moments</span></h2>
+
+            <div class="moments-carousel" id="moments-carousel">
+                <div class="moments-track">
+
+                    <div class="toggle-card-wrapper">
+                        <div class="toggle-card">
+                            <div class="card-front">
+                                <img src="images/BAP.jpg" alt="Moment 1">
+                            </div>
+                            <div class="card-back">
+                                <h3>Academic Achievement</h3>
+                                <p>Awarded for maintaining top academic performance in the year 2023-2024. Recognizes
+                                    consistency and dedication to my studies.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="toggle-card-wrapper">
+                        <div class="toggle-card">
+                            <div class="card-front">
+                                <img src="images/jit_hackathon.jpg" alt="Moment 2">
+                            </div>
+                            <div class="card-back">
+                                <h3>Hackathon Team</h3>
+                                <p>Collaborated with a diverse team of developers to build a real-time solution during a
+                                    24-hour intense coding sprint.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="toggle-card-wrapper">
+                        <div class="toggle-card">
+                            <div class="card-front">
+                                <img src="images/mic.jpg" alt="Moment 3">
+                            </div>
+                            <div class="card-back">
+                                <h3>Winning Pitch</h3>
+                                <p>Successfully pitched an AI-driven project at a regional competition, securing the
+                                    first prize and recognition from industry leaders.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="toggle-card-wrapper">
+                        <div class="toggle-card">
+                            <div class="card-front">
+                                <img src="images/pongal'26.jpg" alt="Moment 4">
+                            </div>
+                            <div class="card-back">
+                                <h3>IEEE Presentation</h3>
+                                <p>Shared insights on the future of web development and software engineering at an IEEE
+                                    student branch event in 2026.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="toggle-card-wrapper">
+                        <div class="toggle-card">
+                            <div class="card-front">
+                                <img src="images/sympo'25.jpg" alt="Moment 5">
+                            </div>
+                            <div class="card-back">
+                                <h3>Tech Symposium</h3>
+                                <p>Engaged in cross-platform learning and workshops during the 2025 technical symposium,
+                                    focusing on automation and clean code.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="toggle-card-wrapper">
+                        <div class="toggle-card">
+                            <div class="card-front">
+                                <img src="images/webinar_juniors.jpg" alt="Moment 6">
+                            </div>
+                            <div class="card-back">
+                                <h3>Mentoring Session</h3>
+                                <p>Gave back to the community by mentoring junior students on internship strategies and
+                                    full-stack project building.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <style>
+            .moments-section {
+                padding: 100px 0;
+                overflow: hidden;
+                background: radial-gradient(circle at center, rgba(168, 85, 247, 0.05) 0%, transparent 70%);
+            }
+
+            .moments-container {
+                max-width: 1500px;
+                margin: 0 auto;
+                padding: 0 20px;
+            }
+
+            .moments-carousel {
+                width: 100%;
+                overflow-x: auto;
+                scroll-behavior: smooth;
+                cursor: grab;
+                padding: 60px 0;
+                scrollbar-width: none;
+                -ms-overflow-style: none;
+            }
+
+            .moments-carousel::-webkit-scrollbar {
+                display: none;
+            }
+
+            .moments-carousel:active {
+                cursor: grabbing;
+                scroll-behavior: auto;
+            }
+
+            .moments-track {
+                display: flex;
+                gap: 50px;
+                padding: 40px;
+                width: max-content;
+                min-width: 100%;
+                justify-content: center;
+                align-items: center;
+                position: relative;
+            }
+
+            .toggle-card-wrapper {
+                width: 580px;
+                height: 340px;
+                flex-shrink: 0;
+                transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+            }
+
+            .toggle-card-wrapper:hover {
+                transform: translateY(-10px);
+                z-index: 10;
+            }
+
+            .toggle-card {
+                width: 100%;
+                height: 100%;
+                position: relative;
+                transform-style: preserve-3d;
+                transition: transform 0.8s cubic-bezier(0.4, 0.2, 0.2, 1);
+                border-radius: 12px;
+                box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            }
+
+            .toggle-card.is-flipped {
+                transform: rotateY(180deg);
+            }
+
+            .card-front,
+            .card-back {
+                position: absolute;
+                inset: 0;
+                backface-visibility: hidden;
+                border-radius: 12px;
+                overflow: hidden;
+                border: 2px solid rgba(168, 85, 247, 0.15);
+                transition: border-color 0.3s ease, box-shadow 0.3s ease;
+            }
+
+            .toggle-card-wrapper:hover .card-front,
+            .toggle-card-wrapper:hover .card-back {
+                border-color: rgba(168, 85, 247, 0.6);
+                box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
+            }
+
+            .card-front img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center center;
+                display: block;
+                filter: contrast(1.05) brightness(1.02) saturate(1.1);
+                image-rendering: -webkit-optimize-contrast;
+                transform: scale(1);
+                transition: transform 0.5s ease;
+            }
+
+            .toggle-card-wrapper:hover .card-front img {
+                transform: scale(1.03);
+            }
+
+            .card-back {
+                background: rgba(15, 12, 30, 0.98);
+                backdrop-filter: blur(15px);
+                transform: rotateY(180deg);
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                padding: 40px;
+                text-align: center;
+                border: 2px solid var(--primary-color);
+            }
+
+            .card-back h3 {
+                color: var(--primary-color);
+                font-family: 'Orbitron', sans-serif;
+                font-size: 1.5rem;
+                margin-bottom: 20px;
+                text-shadow: 0 0 10px rgba(168, 85, 247, 0.4);
+            }
+
+            .card-back p {
+                color: #ffffff;
+                font-size: 1.05rem;
+                line-height: 1.7;
+            }
+
+            /* Neon Glow reflection on floor/track */
+            .moments-track::after {
+                content: '';
+                position: absolute;
+                bottom: -20px;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 95%;
+                height: 40px;
+                background: radial-gradient(ellipse at center, rgba(168, 85, 247, 0.1) 0%, transparent 80%);
+                filter: blur(15px);
+                pointer-events: none;
+                z-index: -1;
+            }
+        </style>
+
+        <script>
+            (function () {
+                const slider = document.getElementById('moments-carousel');
+                if (!slider) return;
+
+                let isDown = false;
+                let startX;
+                let scrollLeft;
+                let moved = false;
+
+                // Drag Logic
+                slider.addEventListener('mousedown', (e) => {
+                    isDown = true;
+                    moved = false;
+                    startX = e.pageX - slider.offsetLeft;
+                    scrollLeft = slider.scrollLeft;
+                });
+
+                slider.addEventListener('mouseleave', () => isDown = false);
+                slider.addEventListener('mouseup', () => isDown = false);
+
+                slider.addEventListener('mousemove', (e) => {
+                    if (!isDown) return;
+                    const x = e.pageX - slider.offsetLeft;
+                    const walk = (x - startX) * 2;
+                    if (Math.abs(walk) > 5) moved = true;
+                    slider.scrollLeft = scrollLeft - walk;
+                });
+
+                // Flip Logic
+                const cards = document.querySelectorAll('.toggle-card');
+                cards.forEach(card => {
+                    card.addEventListener('click', () => {
+                        // Avoid flipping if the user was dragging
+                        if (moved) return;
+
+                        // Close other cards first
+                        cards.forEach(c => {
+                            if (c !== card) c.classList.remove('is-flipped');
+                        });
+
+                        card.classList.toggle('is-flipped');
+                    });
+                });
+            })();
+        </script>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="experience section" id="experience">
+        <div class="container">
+            <h2 class="section-title">Work <span>Experience</span></h2>
+
+            <div class="experience-grid">
+
+                <div class="experience-card glass">
+                    <h3>Web Development Intern</h3>
+                    <h4>Ziga Infotech Ventures Pvt. Ltd.</h4>
+                    <span class="date">Dec 2025 – Jan 2026</span>
+
+                    <p>
+                        Developed multiple web applications and Python GUI tools, focusing on real-time functionality
+                        and data persistence.
+                    </p>
+
+                    <ul>
+                        <li>Developed multiple web applications (Typing Speed Tester, Student Mark Manager, Expense
+                            Tracker) using HTML, CSS, and JavaScript.</li>
+                        <li>Built a Python Tkinter GUI application with login authentication and a navigation system.
+                        </li>
+                        <li>Implemented data persistence, DOM manipulation, and GPA/CGPA calculation logic.</li>
+                    </ul>
+
+                    <a href="certificates/zigainfotech-intern.pdf" target="_blank" class="btn btn-small">
+                        View Certificate
+                    </a>
+
+                </div>
+
+                <!-- Add more experiences like this -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume section" id="resume">
+        <div class="container">
+            <h2 class="section-title">My <span>Resume</span></h2>
+
+            <div class="resume-box glass">
+                <h3>My Resume</h3>
+                <p>
+                    Here's a comprehensive overview of my professional experience,
+                    skills, and education.
+                </p>
+
+                <a href="resume/Preethi_Sree_Resume.pdf" target="_blank" class="btn">
+                    Download Resume (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="contact-grid">
+                <div class="contact-info" data-reveal="left">
+                    <a href="mailto:preethisreek2706@gmail.com" class="contact-card glass">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>preethisreek2706@gmail.com</p>
+                        </div>
+                    </a>
+                    <a href="https://www.google.com/maps/place/Tambaram,+Chennai,+Tamil+Nadu" target="_blank"
+                        rel="noopener noreferrer" class="contact-card glass">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Tambaram, Chennai, Tamil Nadu, India</p>
+                        </div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/preethi-sree-k-173a22281" target="_blank"
+                        rel="noopener noreferrer" class="contact-card glass">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>www.linkedin.com/in/preethi-sree-k-173a22281</p>
+                        </div>
+                    </a>
+                </div>
+
+                <form class="contact-form glass" id="contact-form" data-reveal="right" enctype="multipart/form-data">
+                    <!-- Honeypot for Spam Prevention -->
+                    <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off">
+
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder=" " required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder=" " required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder=" " required>
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <div class="form-group file-upload-group">
+                        <input type="file" id="attachment" name="attachment" accept=".pdf,.docx,.jpg,.jpeg,.png">
+                        <label for="attachment" class="file-label">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <span id="file-name">Upload File (Optional) - Max 5MB</span>
+                        </label>
+                    </div>
+
+                    <div id="form-messages" class="form-messages"></div>
+
+                    <button type="submit" class="btn btn-glow" id="submit-btn"
+                        style="width: 80%; max-width: 300px; display: flex; margin: 0 auto; justify-content: center; align-items: center; gap: 10px;">
+                        <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2025 Preethi Sree K. Crafted with <i class="fas fa-heart"></i> & AI.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/preethisreek" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/preethi-sree-k-173a22281" target="_blank"
+                    rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:preethisreek2706@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- EmailJS Integration -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init("wPMzAKht1FtUol1v5");
+        })();
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
